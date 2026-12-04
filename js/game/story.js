@@ -1,0 +1,126 @@
+// All dialogue for DeadHouse. Cutscenes are arrays of {who, text}; radio keys are short barks.
+const L = (who, text) => ({ who, text });
+
+export const SCENES = {
+  ch1_intro: [
+    L('TEO', 'Signal\'s clean, Iris. You\'re at the Vale estate gate. Last ping from Dr. Marsh\'s team came from inside the main house, nine hours ago.'),
+    L('IRIS', 'Nine hours. And the local police?'),
+    L('TEO', 'Sent two cars yesterday. Neither came back. That\'s why the Foundation called us instead of them.'),
+    L('IRIS', 'Recovery job, then. Find Marsh, find her people, walk them out.'),
+    L('TEO', 'One more thing. The thermal drone shows bodies on the lawn. Lots of them. Some of them are... moving.'),
+    L('IRIS', 'Noted. Keep the van warm, Teo. I\'m going in.'),
+  ],
+  ch1_boss: [
+    L('HOLLIS', 'Gate\'s shut, girl. Master Vale don\'t take visitors after dark.'),
+    L('IRIS', 'I\'m not here for your master. I\'m here for the woman he took.'),
+    L('HOLLIS', 'Then you\'ll stay too. Everyone stays. The garden needs feeding.'),
+    L('TEO', 'Iris, that lantern he\'s carrying is throwing heat like a furnace. Break it and he loses his fire.'),
+  ],
+  ch1_outro: [
+    L('IRIS', 'He\'s down. Groundskeeper\'s keys... and a page torn from a journal.'),
+    L('NOTE', '"The house grows when it is fed. Augustin says the East Wing is where it keeps its young. God forgive me, I helped him build the nursery." — E.M.'),
+    L('TEO', 'E.M. Elena Marsh. She\'s alive, or she was when she wrote that.'),
+    L('IRIS', 'Then the East Wing is next. Stay on the line.'),
+  ],
+  ch2_intro: [
+    L('TEO', 'East Wing. The blueprints show servant quarters, a long gallery, and a nursery that was walled up in 1931.'),
+    L('IRIS', 'Walled up. And yet the door\'s standing open.'),
+    L('TEO', 'I\'m reading movement in the ceiling cavities. Keep your eyes up.'),
+  ],
+  ch2_boss: [
+    L('MATRON', 'Hush now. Hush. The little ones are sleeping.'),
+    L('IRIS', 'Whatever you were, you\'re not a nurse anymore.'),
+    L('MATRON', 'I am what the house needed. And it needs more children.'),
+    L('TEO', 'Those glowing sacs on her body, that\'s where the crawlers come from. Burst them and she\'ll have nothing left to hide behind.'),
+  ],
+  ch2_outro: [
+    L('IRIS', 'It\'s over. She\'s... she\'s not moving.'),
+    L('TEO', 'Iris, I just got a burst transmission on the Foundation band. It\'s Marsh.'),
+    L('ELENA', '...if anyone hears this, I\'m in the chapel. He\'s using us to sing it awake. Please hurry. The others are already gone.'),
+    L('IRIS', 'Chapel. Teo, give me the fastest route.'),
+  ],
+  ch3_intro: [
+    L('TEO', 'Through the library, across the cloister, and into the chapel. Vale\'s followers are armed, crossbows mostly. They\'ll take cover, so be patient.'),
+    L('IRIS', 'Followers. People chose this.'),
+    L('TEO', 'People always choose something. Watch the windows, there\'s a storm rolling in.'),
+  ],
+  ch3_boss: [
+    L('ELENA', 'Iris? Iris Calder? Thank God. Don\'t come closer, they\'re above the altar!'),
+    L('CHOIR', 'WE WERE THE FIRST TO SING FOR HIM. WE WILL BE THE LAST.'),
+    L('IRIS', 'Elena, get down behind the pews. I\'ll handle the choir.'),
+    L('TEO', 'Only one of those heads is ever really there. The one singing. Hit that one, and hide when they all start to harmonize.'),
+  ],
+  ch3_outro: [
+    L('ELENA', 'You came. Nobody was supposed to come.'),
+    L('IRIS', 'I\'m taking you out of here. Can you walk?'),
+    L('ELENA', 'I can walk. But we can\'t leave. Vale isn\'t in the house, Iris. Vale is the house. The roots are in the cellar, under all of it.'),
+    L('ELENA', 'If we leave it alive, it will just find another family. Another team. Another town.'),
+    L('IRIS', 'Then we end it. Teo, tell the Foundation we\'re going down.'),
+    L('TEO', '...Copy. Going down. For the record, I hate this.'),
+  ],
+  ch4_intro: [
+    L('ELENA', 'The cellar runs the full length of the estate. Wine stores, then the old crypt, then something he dug himself.'),
+    L('IRIS', 'Stay behind me and keep the light up.'),
+    L('TEO', 'Iris, the house\'s walls are reading warm. Body warm. Like the whole place has a pulse.'),
+  ],
+  ch4_boss: [
+    L('VALE', 'Miss Calder. You have done a remarkable amount of damage to my household.'),
+    L('IRIS', 'You turned your staff into monsters and your guests into food.'),
+    L('VALE', 'I made them permanent. This house will outlast every one of you. And beneath it, I will outlast the house.'),
+    L('ELENA', 'Iris, when he falls, the heart will wake up. Watch its eyes. They open one at a time.'),
+  ],
+  ch4_outro: [
+    L('ELENA', 'It\'s collapsing. The whole thing is coming down on top of itself!'),
+    L('IRIS', 'Then we don\'t stay to watch. Teo! Bring the van to the east gate, now!'),
+    L('TEO', 'Already rolling. Go, go, go!'),
+  ],
+  ending: [
+    L('TEO', 'Fire crews say there\'s nothing left of the Vale estate but the foundation stones.'),
+    L('ELENA', 'Good. Let it stay buried.'),
+    L('IRIS', 'Forty-one people went into that house over the years. We brought two out.'),
+    L('ELENA', 'Three. You\'re forgetting yourself.'),
+    L('TEO', 'Foundation\'s already got another file on my desk. A lighthouse, up the coast. Lights that come on by themselves.'),
+    L('IRIS', '...Of course it does. Fuel up the van.'),
+  ],
+};
+
+export const RADIO = {
+  ch1_s1: [L('TEO', 'Movement in the hedges. Stay low between shots, cover reloads you.')],
+  ch1_s2: [L('IRIS', 'The fountain\'s full of something that isn\'t water.')],
+  ch1_survivor: [L('TEO', 'Civilian on your left! Don\'t hit them!')],
+  ch1_s3: [L('TEO', 'Supply crates near the gatehouse. Shoot them open.')],
+  ch1_s4: [L('TEO', 'Big signature coming from the courtyard. Really big.')],
+  hollis_summon: [L('HOLLIS', 'Up, my roses. Up from the beds.')],
+  hollis_lantern: [L('TEO', 'Lantern\'s gone! He\'s wide open now, but he\'s faster. Watch the scythe!')],
+  ch2_s1: [L('TEO', 'Those bloated ones spit. Red marker means it\'s going to land. Duck.')],
+  ch2_s2: [L('IRIS', 'Cribs. Dozens of them. All empty.')],
+  ch2_s3: [L('TEO', 'Heavy one coming. Its body is plated, aim for the head.')],
+  ch2_s4: [L('TEO', 'Something\'s moving above the nursery ceiling. Get ready.')],
+  matron_fall: [L('TEO', 'She dropped! Her head\'s exposed, hit it before she reaches you!')],
+  ch3_s1: [L('TEO', 'Cultists behind barricades. Wait for them to pop up, then fire.')],
+  ch3_s2: [L('IRIS', 'Who keeps a library this size and reads nothing but his own handwriting?')],
+  ch3_s3: [L('TEO', 'Those pale things phase in and out. Only shoot when they\'re solid.')],
+  ch3_s4: [L('ELENA', 'I can hear you! I\'m in the chapel, please, it\'s starting!')],
+  choir_last: [L('ELENA', 'One left! It\'s screaming, cover your ears!')],
+  ch4_s1: [L('ELENA', 'These casks are full of lamp oil. Use them.')],
+  ch4_s2: [L('TEO', 'Contacts on all sides. Iris, pick your shots.')],
+  ch4_s3: [L('ELENA', 'This is the crypt. The Vale family. All seven generations. All of them him.')],
+  ch4_s4: [L('TEO', 'The pulse is right in front of you. That\'s the center.')],
+  vale_servants: [L('VALE', 'My faithful. Attend me.')],
+  vale_heart: [L('VALE', 'You think this body was the master? I am only the house\'s hand.'), L('ELENA', 'The eyes! Shoot the open eye!')],
+  vale_core: [L('ELENA', 'That\'s the core! That\'s him! End it, Iris!')],
+  survivor_saved: [L('TEO', 'Civilian\'s clear. Good work.')],
+  civilian_hit: [L('TEO', 'Iris! That was a civilian!')],
+  low_health: [L('TEO', 'Your vitals are dropping. Use cover!')],
+};
+
+export const CREDITS = [
+  ['DEADHOUSE', ''],
+  ['An original arcade cover shooter', ''],
+  ['Design, Code, Art & Sound', 'Built with Claude for you'],
+  ['Engine', 'Hand-rolled Canvas 3D'],
+  ['Audio', 'Real-time Web Audio synthesis'],
+  ['Cast', 'Iris Calder · Teo Brandt · Dr. Elena Marsh'],
+  ['Antagonists', 'Augustin Vale · Hollis Barrow · The Matron · The Choir'],
+  ['', 'Thank you for playing.'],
+];

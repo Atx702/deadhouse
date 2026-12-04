@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeadHouse</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; }
+  #stage { position: relative; }
+  #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #gl { background: #000; }
+  #game { cursor: none; touch-action: none; }
+  #vr { position: fixed; right: 18px; bottom: 18px; z-index: 5; padding: 12px 22px; font: bold 16px Georgia, serif;
+        color: #f1e4c8; background: rgba(90, 10, 14, 0.85); border: 2px solid #8a6b3a; border-radius: 8px; cursor: pointer; display: none; }
+  #vr:hover { background: rgba(140, 20, 24, 0.95); }
+  #vrnote { position: fixed; left: 18px; bottom: 18px; z-index: 5; color: #8a7a62; font-size: 13px; display: none; }
+  body.in-vr #vr { display: none !important; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<button id="vr">ENTER VR</button>
+<div id="vrnote"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
