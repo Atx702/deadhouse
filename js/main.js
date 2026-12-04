@@ -42,6 +42,10 @@ class App {
     if (!ok) { note.textContent = 'No VR headset detected — desktop mode.'; note.style.display = 'block'; return; }
     btn.style.display = 'block';
     btn.onclick = () => { this.audio.unlock(); this.view.enterVR().catch((e) => { note.textContent = 'Could not start VR: ' + e.message; note.style.display = 'block'; }); };
+    // Installed as a Quest app (immersive PWA): launching the app counts as the user gesture,
+    // so go straight into VR. If the browser refuses, the ENTER VR button stays available.
+    const installed = window.getDigitalGoodsService !== undefined || window.matchMedia('(display-mode: standalone)').matches;
+    if (installed) this.view.enterVR().catch(() => {});
   }
 
   get settings() { return this.save.settings; }

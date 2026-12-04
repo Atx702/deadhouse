@@ -100,6 +100,7 @@ export class View {
       dot.renderOrder = 2100; dot.visible = false; this.rig.add(dot);
       const hand = { i, ctrl, grip, pointer, dot, source: null, prev: [], stickX: 0, stickY: 0 };
       ctrl.addEventListener('connected', (e) => { hand.source = e.data; });
+      ctrl.addEventListener('selectstart', () => this.app.audio.unlock()); // a trigger pull is a user gesture
       ctrl.addEventListener('disconnected', () => { hand.source = null; });
       return hand;
     });
